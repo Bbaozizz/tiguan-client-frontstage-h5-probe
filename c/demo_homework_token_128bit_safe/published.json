@@ -1,0 +1,79 @@
+{
+  "schema_version": "frontstage_homework_card.v0",
+  "client_public_id": "c_demo_001",
+  "token": "demo_homework_token_128bit_safe",
+  "published_at": "2026-06-20T00:00:00+08:00",
+  "current_focus": "这周先把脚踝活动和膝盖对齐练清楚，不追求做多。",
+  "version_note": "本次以页面里的作业为准，旧聊天里的深蹲先暂停。",
+  "changes": [
+    {
+      "type": "adjusted",
+      "text": "台阶练习从 3 组改成 2 组，先做慢。"
+    },
+    {
+      "type": "paused",
+      "text": "深蹲本周暂停，避免和新的膝盖控制练习混在一起。"
+    }
+  ],
+  "sections": {
+    "must_do": [
+      {
+        "id": "hw_001",
+        "name": "靠墙脚踝活动",
+        "dosage": "每天 2 组，每组 10 次",
+        "cue": "脚跟贴地，膝盖慢慢往前，不要急着压。",
+        "media": {
+          "type": "image_pair",
+          "label": "看动作位置",
+          "images": [
+            {
+              "label": "开始",
+              "src": "media/synthetic/ankle-start.svg"
+            },
+            {
+              "label": "结束",
+              "src": "media/synthetic/ankle-end.svg"
+            }
+          ]
+        },
+        "special_note": "如果脚踝前侧卡住但不痛，可以先把幅度做小。"
+      },
+      {
+        "id": "hw_002",
+        "name": "台阶上膝盖对齐练习",
+        "dosage": "隔天 2 组，每组 8 次",
+        "cue": "膝盖对准第二脚趾，动作慢一点。",
+        "media": {
+          "type": "video_button",
+          "label": "现场视频待补充",
+          "url": ""
+        },
+        "special_note": "如果膝盖前侧痛明显加重，先停下并发微信。"
+      }
+    ],
+    "conditional": [
+      {
+        "id": "hw_003",
+        "name": "小腿外侧轻放松",
+        "dosage": "走路后紧的时候做 1 分钟",
+        "cue": "只做到酸胀，不要压到麻。",
+        "media": {
+          "type": "none"
+        },
+        "special_note": "不紧就不用做，不需要每天强行加。"
+      }
+    ],
+    "paused": [
+      {
+        "name": "深蹲",
+        "reason": "本周先暂停，等膝盖对齐练稳定后再恢复。"
+      }
+    ]
+  },
+  "feedback": {
+    "primary_label": "不舒服 / 不会做 / 不确定",
+    "form_url": "",
+    "fallback_note": "如果按钮暂时打不开，请直接微信发给包哥：哪个动作、哪里不舒服或哪里不确定。"
+  },
+  "publish_status": "published"
+}

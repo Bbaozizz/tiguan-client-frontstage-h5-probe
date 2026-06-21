@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" role="img" aria-label="靠墙脚踝活动开始位置">
+  <rect width="320" height="220" fill="#F7F8FA"/>
+  <rect x="40" y="42" width="16" height="126" rx="4" fill="#D8DEE7"/>
+  <path d="M74 168h184" stroke="#C9D2DC" stroke-width="8" stroke-linecap="round"/>
+  <path d="M115 82c28 10 46 33 55 70" fill="none" stroke="#1F7A6D" stroke-width="18" stroke-linecap="round"/>
+  <path d="M170 152c24 1 43 8 58 21" fill="none" stroke="#1F2933" stroke-width="18" stroke-linecap="round"/>
+  <circle cx="115" cy="82" r="10" fill="#1F7A6D"/>
+  <text x="24" y="198" fill="#667085" font-family="Arial, sans-serif" font-size="16">开始：脚跟贴地，膝盖先放松</text>
+</svg>
