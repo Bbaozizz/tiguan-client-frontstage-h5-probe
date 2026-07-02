@@ -2,78 +2,99 @@
   "schema_version": "frontstage_homework_card.v0",
   "client_public_id": "c_demo_001",
   "token": "demo_homework_token_128bit_safe",
-  "published_at": "2026-06-20T00:00:00+08:00",
-  "current_focus": "这周先把脚踝活动和膝盖对齐练清楚，不追求做多。",
-  "version_note": "本次以页面里的作业为准，旧聊天里的深蹲先暂停。",
+  "published_at": "2026-07-06T18:30:00+08:00",
+  "assignment_title": "7.6 家庭作业",
+  "current_focus": "膝盖稳住每天站立，慢慢找回简单腿部动作",
+  "estimated_duration": "10-15 分钟",
+  "equipment": [
+    "弹力带",
+    "瑜伽垫"
+  ],
+  "progress": {
+    "anchor": "下楼前几阶发虚、不敢踩",
+    "target": "膝盖稳稳扛住每天上课的站立",
+    "around": "今天 3 个动作都围绕「站立承重时膝盖方向不乱」",
+    "closing": {
+      "message": "今天练得不错，就到这儿吧。",
+      "reminder": "训练过程中有任何不舒服，都记得告诉我。",
+      "cta": "收工",
+      "illustration": {
+        "src": "./media/micro-illustrations/closing-roll-mat-doodle.png",
+        "alt": "练完后卷起瑜伽垫的收尾插图"
+      }
+    }
+  },
+  "home_entry": {
+    "title": "恢复跳舞第一步 下楼膝盖先稳住",
+    "title_lines": [
+      "恢复跳舞第一步",
+      "下楼膝盖先稳住"
+    ],
+    "meta": "3 个动作｜约 10-15 分钟",
+    "preparation": "准备：弹力带、瑜伽垫",
+    "illustration": {
+      "src": "./media/micro-illustrations/home-hat-only-token.png",
+      "alt": "帽子的手绘标志"
+    },
+    "status": "适合训练",
+    "recommendation_label": "本阶段训练目标",
+    "recommendation": "先让膝盖稳稳扛住每天上课的站立，再一点点把简单的腿部动作找回来",
+    "supporting_note": "暑假班站得多，先稳住，不急着加难度",
+    "safety_note": "做完有不舒服，直接微信包哥"
+  },
+  "version_note": "今天按卡片完成，有不舒服直接反馈。",
   "changes": [
     {
       "type": "adjusted",
-      "text": "台阶练习从 3 组改成 2 组，先做慢。"
-    },
-    {
-      "type": "paused",
-      "text": "深蹲本周暂停，避免和新的膝盖控制练习混在一起。"
+      "text": "本周作业围绕暑假班站立负荷调整。"
     }
   ],
   "sections": {
     "must_do": [
       {
-        "id": "hw_001",
-        "name": "靠墙脚踝活动",
-        "dosage": "每天 2 组，每组 10 次",
-        "cue": "脚跟贴地，膝盖慢慢往前，不要急着压。",
+        "id": "hw_lower_leg_rotation_control",
+        "name": "小腿旋转控制",
+        "dosage": "15 个一组，3 组",
+        "cue": "脚踩稳，大拇指球踩住，膝盖不要跟着乱晃，慢慢把小腿往里转回来。",
+        "action_variable": "控制方向：膝盖不乱晃",
         "media": {
-          "type": "image_pair",
-          "label": "看动作位置",
-          "images": [
-            {
-              "label": "开始",
-              "src": "media/synthetic/ankle-start.svg"
-            },
-            {
-              "label": "结束",
-              "src": "media/synthetic/ankle-end.svg"
-            }
-          ]
-        },
-        "special_note": "如果脚踝前侧卡住但不痛，可以先把幅度做小。"
+          "type": "image",
+          "src": "./media/action-images/lower-leg-rotation-control.png",
+          "alt": "小腿旋转控制 动作图"
+        }
       },
       {
-        "id": "hw_002",
-        "name": "台阶上膝盖对齐练习",
-        "dosage": "隔天 2 组，每组 8 次",
-        "cue": "膝盖对准第二脚趾，动作慢一点。",
+        "id": "hw_front_foot_support_iso",
+        "name": "前脚支撑等长训练",
+        "dosage": "10 秒/次，6 次/组，3 组",
+        "cue": "骨盆摆正，右脚踩稳，重心慢慢移到右脚，膝盖到脚尖附近即可，不追求蹲深。",
+        "action_variable": "承重稳定",
         "media": {
-          "type": "video_button",
-          "label": "现场视频待补充",
-          "url": ""
-        },
-        "special_note": "如果膝盖前侧痛明显加重，先停下并发微信。"
+          "type": "image",
+          "src": "./media/action-images/front-foot-support-iso.png",
+          "alt": "前脚支撑等长训练 动作图"
+        }
+      },
+      {
+        "id": "hw_prone_hamstring_curl_eccentric",
+        "name": "俯卧勾腿离心控制",
+        "dosage": "10 个一组，3 组",
+        "cue": "勾上去以后，慢慢放下来，放下来的过程也要有拉住的感觉，不要一下掉下来。",
+        "action_variable": "离心控制：慢放",
+        "media": {
+          "type": "image",
+          "src": "./media/action-images/prone-hamstring-curl-eccentric.png",
+          "alt": "俯卧勾腿离心控制 动作图"
+        }
       }
     ],
-    "conditional": [
-      {
-        "id": "hw_003",
-        "name": "小腿外侧轻放松",
-        "dosage": "走路后紧的时候做 1 分钟",
-        "cue": "只做到酸胀，不要压到麻。",
-        "media": {
-          "type": "none"
-        },
-        "special_note": "不紧就不用做，不需要每天强行加。"
-      }
-    ],
-    "paused": [
-      {
-        "name": "深蹲",
-        "reason": "本周先暂停，等膝盖对齐练稳定后再恢复。"
-      }
-    ]
+    "conditional": [],
+    "paused": []
   },
   "feedback": {
     "primary_label": "不舒服 / 不会做 / 不确定",
     "form_url": "",
-    "fallback_note": "如果按钮暂时打不开，请直接微信发给包哥：哪个动作、哪里不舒服或哪里不确定。"
+    "fallback_note": "如果不确定，直接微信发给包哥。"
   },
   "publish_status": "published"
 }
